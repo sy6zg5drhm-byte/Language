@@ -1,0 +1,42 @@
+/* Reading room, lounge, garden */
+.readingcard { background: linear-gradient(160deg, #fff, var(--cyan)); }
+body.dark .readingcard { background: linear-gradient(160deg, var(--surface-3), var(--surface)); }
+.readingline { padding: 12px 0; border-bottom: 1px dashed var(--line); }
+.readingline p { margin-bottom: 4px; line-height: 1.7; }
+.readingtranslation { color: var(--ink-soft); font-style: italic; }
+.lounge { background: linear-gradient(150deg, var(--honeydew), var(--cyan)); }
+body.dark .lounge { background: linear-gradient(150deg, #223A44, #1E2442); }
+.playgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0; }
+.playgrid button { min-height: 64px; white-space: normal; }
+.breathorb { width: 120px; height: 120px; margin: 28px auto; border-radius: 50%;
+  background: radial-gradient(circle at 34% 28%, #fff 0, var(--cyan) 22%, var(--frost) 58%, var(--wisteria) 100%);
+  box-shadow: inset -8px -10px 18px rgba(95,89,176,.25), 0 0 0 14px rgba(159,226,238,.28), 0 24px 36px -16px rgba(70,80,160,.6);
+  transition: transform 4s ease-in-out; }
+.breathorb.in { transform: scale(1.22); }
+
+.garden { background: linear-gradient(160deg, var(--honeydew), var(--cyan) 60%, #E8E5FA); }
+body.dark .garden { background: linear-gradient(160deg, #1F3340, #232A4F); }
+.gardenplot { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; text-align: center; }
+.gardenplot .plant { padding: 10px 4px 12px; border-radius: 22px; background: linear-gradient(170deg, rgba(255,255,255,.75), rgba(255,255,255,.25)); box-shadow: var(--sh-hi), 0 12px 22px -14px rgba(70,80,150,.45); }
+body.dark .gardenplot .plant { background: linear-gradient(170deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); }
+.gardenplot svg { width: 100%; max-width: 150px; height: auto; display: block; margin: 0 auto; }
+.gardenplot svg .sway { transform-origin: 60px 100px; animation: sway 6s ease-in-out infinite; }
+@keyframes sway { 0%,100% { transform: rotate(-1.2deg) } 50% { transform: rotate(1.2deg) } }
+.gardenplot strong { display: block; font: 700 13px var(--font-display); margin-top: 4px; }
+.gardenplot small { display: block; font-size: 11.5px; line-height: 1.35; }
+.gardenplot .plant { display: flex; flex-direction: column; justify-content: flex-end; }
+
+.miles { display: flex; justify-content: center; gap: 6px; margin-top: 8px; }
+.miles i { width: 10px; height: 10px; border-radius: 50%; background: var(--surface-3); box-shadow: inset 0 1px 2px rgba(70,80,150,.25); }
+.miles i.on { background: radial-gradient(circle at 35% 30%, #fff, var(--frost) 55%, var(--slate)); box-shadow: 0 2px 4px rgba(95,89,176,.4); }
+.contextline .gem.sm { display: inline-grid; vertical-align: middle; margin-right: 8px; }
+
+.fccard { position: relative; min-height: 170px; margin: 14px 0; perspective: 900px; cursor: pointer; }
+.fcface { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 18px; text-align: center; border-radius: 24px; backface-visibility: hidden; -webkit-backface-visibility: hidden; transition: transform .6s var(--ease); box-shadow: var(--sh-card); }
+.fcface.front { background: linear-gradient(160deg, #fff, var(--cyan)); transform: rotateY(0); }
+.fcface.back { background: linear-gradient(160deg, #EFEDFB, #D9D5F5); transform: rotateY(180deg); color: #2d2a5e; }
+body.dark .fcface.front { background: linear-gradient(160deg, var(--surface-3), var(--surface)); }
+body.dark .fcface.back { background: linear-gradient(160deg, #3A3573, #2B2757); color: #fff; }
+.fccard.flipped .front { transform: rotateY(-180deg); }
+.fccard.flipped .back { transform: rotateY(0); }
+.fcface .hint { opacity: .7; margin-top: 8px; }

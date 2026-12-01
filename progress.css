@@ -1,0 +1,10 @@
+/* Progress */
+.langprog { padding: 18px; }
+.langprog .head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.langprog h3 { margin: 0; display: flex; align-items: center; gap: 10px; }
+.langprog .pct { font: 700 22px var(--font-display); letter-spacing: -.03em; }
+.langprog.de .pct { color: var(--de-ink); } .langprog.en .pct { color: var(--en-ink); } .langprog.zh .pct { color: var(--zh-ink); }
+.bars { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; align-items: end; height: 120px; margin-top: 10px; }
+.bars div { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 6px; font: 700 11px var(--font-display); color: var(--ink-faint); }
+.bars i { display: block; width: 100%; max-width: 34px; min-height: 6px; border-radius: 10px 10px 6px 6px; background: linear-gradient(180deg, var(--frost), var(--slate)); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.5); }
+.bars div.today i { background: linear-gradient(180deg, #F4A9C6, var(--zh)); }

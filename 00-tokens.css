@@ -1,0 +1,85 @@
+/* ==========================================================
+   Lingua Journey V1.1 — Design tokens (Soft 3D · Pastel)
+   Palette: Honeydew · Light Cyan · Frosted Blue · Wisteria Blue
+            · Medium Slate Blue · ink #303653
+   ========================================================== */
+:root {
+  /* brand palette */
+  --honeydew: #EAF7ED;
+  --cyan: #E0FAFF;
+  --frost: #9FE2EE;
+  --wisteria: #80A4D4;
+  --slate: #7B75C9;
+  --slate-deep: #5F59B0;
+  --ink: #303653;
+
+  /* semantic */
+  --bg: #F3FAFB;
+  --surface: #FFFFFF;
+  --surface-2: #F3F9FC;
+  --surface-3: #E9F2F8;
+  --line: #D9E5EF;
+  --ink-soft: #565C80;
+  --ink-faint: #6B7095;
+  --accent: var(--slate);
+  --accent-deep: var(--slate-deep);
+  --on-accent: #FFFFFF;
+  --good: #2F9E7A;
+  --warn: #C98A2B;
+
+  /* languages */
+  --de: #7B75C9;  --de-soft: #E9E7FA;  --de-ink: #4A44A0;
+  --en: #3A9FBA;  --en-soft: #DDF4F9;  --en-ink: #1F6F86;
+  --zh: #D8709C;  --zh-soft: #FBE7EF;  --zh-ink: #A93D6C;
+
+  /* typography */
+  --font-display: Outfit, ui-rounded, "SF Pro Rounded", "Avenir Next", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: Nunito, ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+
+  /* shape */
+  --r-sm: 12px;
+  --r-md: 18px;
+  --r-lg: 26px;
+  --r-xl: 34px;
+
+  /* soft 3D (ceramic / satin) shadows */
+  --sh-hi: inset 0 1.5px 0 rgba(255, 255, 255, .95);
+  --sh-lo: inset 0 -3px 8px rgba(128, 164, 212, .14);
+  --sh-card: var(--sh-hi), var(--sh-lo), 0 14px 30px -14px rgba(70, 80, 150, .28), 0 2px 6px rgba(70, 80, 150, .06);
+  --sh-raise: var(--sh-hi), 0 18px 36px -16px rgba(70, 80, 150, .34), 0 3px 8px rgba(70, 80, 150, .08);
+  --sh-press: inset 0 3px 8px rgba(70, 80, 150, .16);
+  --glass: rgba(255, 255, 255, .72);
+  --glass-line: rgba(255, 255, 255, .85);
+
+  --ease: cubic-bezier(.22, .8, .24, 1);
+  --nav-h: 76px;
+  --page-max: 880px;
+}
+
+body.dark {
+  --bg: #141830;
+  --surface: #1E2442;
+  --surface-2: #252C50;
+  --surface-3: #2C3459;
+  --line: #36406C;
+  --ink: #E9ECFA;
+  --ink-soft: #B7BDDB;
+  --ink-faint: #9AA1C6;
+  --accent: #9791E8;
+  --accent-deep: #7F79D6;
+  --on-accent: #14172E;
+  --good: #5CD0A8;
+  --warn: #E5B25B;
+
+  --de: #A19CF0;  --de-soft: #2B2A55;  --de-ink: #C6C2FA;
+  --en: #6CCBE0;  --en-soft: #1F3A4E;  --en-ink: #A5E6F3;
+  --zh: #F08FB5;  --zh-soft: #4A2740;  --zh-ink: #FBB9D1;
+
+  --sh-hi: inset 0 1.5px 0 rgba(255, 255, 255, .08);
+  --sh-lo: inset 0 -3px 8px rgba(0, 0, 0, .22);
+  --sh-card: var(--sh-hi), var(--sh-lo), 0 16px 30px -14px rgba(0, 0, 0, .6), 0 2px 6px rgba(0, 0, 0, .25);
+  --sh-raise: var(--sh-hi), 0 20px 36px -16px rgba(0, 0, 0, .7), 0 3px 8px rgba(0, 0, 0, .3);
+  --sh-press: inset 0 3px 8px rgba(0, 0, 0, .4);
+  --glass: rgba(30, 36, 66, .74);
+  --glass-line: rgba(255, 255, 255, .1);
+}

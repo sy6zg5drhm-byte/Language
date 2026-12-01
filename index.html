@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lingua Journey V1.1</title>
+<meta name="description" content="Lingua Journey V1.1 — học tiếng Đức, Anh, Trung chậm mà chắc.">
+<meta name="theme-color" content="#EAF7ED">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lingua Journey">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="assets/icons/favicon.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Outfit:wght@500;600;700;800&display=swap">
+<!-- styles: tokens → base → layout → components → pages -->
+<link rel="stylesheet" href="css/00-tokens.css">
+<link rel="stylesheet" href="css/01-base.css">
+<link rel="stylesheet" href="css/02-layout.css">
+<link rel="stylesheet" href="css/03-components.css">
+<link rel="stylesheet" href="css/pages/home.css">
+<link rel="stylesheet" href="css/pages/schedule.css">
+<link rel="stylesheet" href="css/pages/lessons.css">
+<link rel="stylesheet" href="css/pages/progress.css">
+<link rel="stylesheet" href="css/pages/menu.css">
+<link rel="stylesheet" href="css/pages/reading.css">
+<link rel="stylesheet" href="css/pages/studio.css">
+</head>
+<body>
+<header class="appbar">
+  <div class="brand"><img alt="" src="assets/icons/logo.png" width="44" height="44"><div><h1>Lingua Journey</h1><small class="eyebrow" style="margin:3px 0 0">V1.1 · HỌC CHẬM · TIẾN XA</small></div></div>
+  <button id="themeBtn" class="icon-button" onclick="toggleDark()" aria-label="Đổi giao diện sáng/tối"></button>
+</header>
+<main id="app"></main>
+<nav id="nav" aria-label="Điều hướng chính"></nav>
+<noscript><p style="padding:24px">Lingua Journey cần bật JavaScript để hoạt động.</p></noscript>
+
+<!-- data -->
+<script defer src="js/data/languages.js"></script>
+<script defer src="js/data/lessons/00-foundation.js"></script>
+<script defer src="js/data/lessons/pack-21.js"></script>
+<script defer src="js/data/lessons/pack-22.js"></script>
+<script defer src="js/data/lessons/pack-23.js"></script>
+<script defer src="js/data/lessons/pack-24.js"></script>
+<script defer src="js/data/lessons/pack-25.js"></script>
+<script defer src="js/data/lessons/pack-26.js"></script>
+<script defer src="js/data/lessons/pack-27.js"></script>
+<script defer src="js/data/lessons/pack-28.js"></script>
+<script defer src="js/data/lessons/pack-29.js"></script>
+<script defer src="js/data/lessons/after-pack-29.js"></script>
+<script defer src="js/data/lessons/pack-31.js"></script>
+<script defer src="js/data/lessons/pack-32.js"></script>
+<script defer src="js/data/lessons/pack-33.js"></script>
+<script defer src="js/data/lessons/pack-34.js"></script>
+<script defer src="js/data/lessons/after-pack-34.js"></script>
+<script defer src="js/data/dialogues.js"></script>
+<script defer src="js/data/dialogues-quiz.js"></script>
+<script defer src="js/data/dialogues-batch2.js"></script>
+<script defer src="js/data/dialogues-batch3.js"></script>
+<script defer src="js/data/han-characters.js"></script>
+<script defer src="js/data/exam-bank.js"></script>
+<script defer src="js/data/sound-bank.js"></script>
+<script defer src="js/data/studio-topics.js"></script>
+<script defer src="js/data/career-dialogues.js"></script>
+<script defer src="js/data/grammar-practice.js"></script>
+<script defer src="js/data/communication.js"></script>
+<script defer src="js/data/four-skills.js"></script>
+<script defer src="js/data/context-dialogues.js"></script>
+<script defer src="js/data/daily-chinese.js"></script>
+<script defer src="js/data/reading-stories.js"></script>
+<!-- core -->
+<script defer src="js/core/utils.js"></script>
+<script defer src="js/core/icons.js"></script>
+<script defer src="js/core/art.js"></script>
+<script defer src="js/core/storage.js"></script>
+<script defer src="js/core/state.js"></script>
+<script defer src="js/core/router.js"></script>
+<script defer src="js/core/audio.js"></script>
+<!-- features -->
+<script defer src="js/features/home/home.js"></script>
+<script defer src="js/features/schedule/schedule.js"></script>
+<script defer src="js/features/lessons/lessons.js"></script>
+<script defer src="js/features/lessons/lesson-detail.js"></script>
+<script defer src="js/features/progress/progress.js"></script>
+<script defer src="js/features/review/review.js"></script>
+<script defer src="js/features/notes/notes.js"></script>
+<script defer src="js/features/timer/timer.js"></script>
+<script defer src="js/features/resources/resources.js"></script>
+<script defer src="js/features/settings/settings.js"></script>
+<script defer src="js/features/menu/menu.js"></script>
+<script defer src="js/features/garden/garden.js"></script>
+<script defer src="js/features/reading/reading.js"></script>
+<script defer src="js/features/lounge/lounge.js"></script>
+<script defer src="js/features/studio/studio.js"></script>
+<script defer src="js/features/studio/pronunciation-lab.js"></script>
+<script defer src="js/features/exam/exam.js"></script>
+<script defer src="js/features/writing/writing-studio.js"></script>
+<script defer src="js/features/writing/career-studio.js"></script>
+<script defer src="js/features/writing/daily-chinese.js"></script>
+<script defer src="js/features/practice/grammar-practice.js"></script>
+<script defer src="js/features/practice/smart-review.js"></script>
+<script defer src="js/features/practice/four-skills.js"></script>
+<script defer src="js/features/practice/context-studio.js"></script>
+<!-- app -->
+<script defer src="js/app/app.js"></script>
+<script defer src="js/app/main.js"></script>
+</body>
+</html>

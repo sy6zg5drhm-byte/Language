@@ -1,0 +1,36 @@
+/* Home — hero artwork, next session, today's rhythm, quote */
+.hero3d {
+  position: relative; overflow: hidden; padding: 24px 22px 22px; margin-bottom: 16px; border: 0;
+  border-radius: var(--r-xl);
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(159, 226, 238, .75), transparent 60%),
+    radial-gradient(90% 80% at 0% 100%, rgba(123, 117, 201, .26), transparent 65%),
+    linear-gradient(150deg, #E0FAFF 0%, #EAF7ED 55%, #E6E3FA 100%);
+  box-shadow: var(--sh-hi), 0 26px 44px -22px rgba(70, 80, 160, .5);
+}
+body.dark .hero3d {
+  background:
+    radial-gradient(120% 90% at 100% 0%, rgba(108, 203, 224, .22), transparent 60%),
+    radial-gradient(90% 80% at 0% 100%, rgba(151, 145, 232, .3), transparent 65%),
+    linear-gradient(150deg, #232A4F, #1E2442);
+}
+.hero3d .copy { position: relative; z-index: 2; max-width: 58%; }
+.hero3d h2 { font-size: clamp(28px, 8vw, 40px); margin: 6px 0 10px; }
+.hero3d .date { color: var(--ink-soft); font-weight: 700; font-size: 14px; text-transform: capitalize; }
+.hero3d .heroart { position: absolute; right: -6px; top: 6px; width: min(54%, 300px); z-index: 1; animation: floaty 7s ease-in-out infinite; }
+.hero3d .facts { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+@keyframes floaty { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+@media (max-width: 400px) { .hero3d .copy { max-width: 62%; } .hero3d .heroart { width: 52%; right: -14px; } }
+
+.nextcard { display: flex; gap: 14px; align-items: center; padding: 18px; border: 0; color: var(--ink);
+  background: linear-gradient(150deg, #fff, #F1F6FD); }
+body.dark .nextcard { background: linear-gradient(150deg, var(--surface-3), var(--surface)); }
+.nextcard .when { font: 700 30px/1 var(--font-display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.nextcard .meta { min-width: 0; flex: 1; }
+.nextcard h3 { margin: 4px 0 8px; }
+.nextcard button { white-space: nowrap; }
+
+.quote { text-align: left; padding: 22px; background: linear-gradient(160deg, var(--cyan), var(--honeydew)); }
+body.dark .quote { background: linear-gradient(160deg, var(--surface-3), var(--surface)); }
+.quote p { font: 600 19px/1.5 var(--font-display); letter-spacing: -.01em; margin: 6px 0 0; }
+.quote .qmark { font: 800 44px/0.6 var(--font-display); color: var(--slate); opacity: .5; }
